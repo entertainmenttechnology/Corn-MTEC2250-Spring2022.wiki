@@ -1,4 +1,4 @@
-## MTEC 2250: FABRICATION FOR PHYSICAL COMPUTING
+## MTEC 2250 - D337: FABRICATION FOR PHYSICAL COMPUTING
 
 Emerging Media Technologies (MTEC)   
 Department of Entertainment Technology  
@@ -9,6 +9,7 @@ Spring 2022
 ### COURSE INFORMATION
 When: Fridays 10:00 AM - 1:20 PM  
 Location: On-Campus in Voorhees V-225  
+Modality: Fully In-Person
 Professor: Josh Corn  
 Course site: [https://github.com/entertainmenttechnology/Corn-MTEC2250-Spring2022](https://github.com/entertainmenttechnology/Corn-MTEC2250-Spring2022)  
 Slack: [https://mtec2250-sp22-f.slack.com/](https://mtec2250-sp22-f.slack.com/)  
