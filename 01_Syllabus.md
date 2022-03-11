@@ -208,7 +208,7 @@ WEEKLY ASSIGNMENT
 * Midterm project work  
 
 **WEEK 8: F 03/18**  
-OPIC 
+TOPIC 
 * Midterm Project Critiques
 
 **WEEK 9: F 03/25**  
