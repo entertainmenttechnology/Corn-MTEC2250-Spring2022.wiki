@@ -9,7 +9,7 @@ Design something that demonstrates what you learned this semester. Choose from o
 
 * PCB interfacing with object (existing or fabricated)
 
-Refer to the [3D printing](https://github.com/entertainmenttechnology/Corn-MTEC2250-Fall2021/wiki/00_3D-Printing-Policy) and [laser cutter](https://github.com/entertainmenttechnology/Corn-MTEC2250-Fall2021/wiki/00_Laser-Cutting-Policy) policy pages on our Wiki to know how to submit files to the corresponding labs.  
+Refer to the [3D printing](https://github.com/entertainmenttechnology/Corn-MTEC2250-Spring2022/wiki/00_3D-Printing-Policy) and [laser cutter](https://github.com/entertainmenttechnology/Corn-MTEC2250-Spring2022/wiki/00_Laser-Cutting-Policy) policy pages on our Wiki to know how to submit files to the corresponding labs.  
 
 ## **Final Project Schedule:**
 * 04/08 - Final Project Proposal Due
