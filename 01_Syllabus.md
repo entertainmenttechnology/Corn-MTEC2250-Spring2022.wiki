@@ -266,8 +266,7 @@ WEEKLY ASSIGNMENT
 
 **WEEK 13: F 05/06**  
 TOPIC  
-* Finishing your project  
-* Sanding, painting, staining  
+Soldering Demonstration. 
 
 LAB
 * Soldering PCBs  
@@ -277,6 +276,10 @@ WEEKLY ASSIGNMENT
 * Work on final projects  
 
 **WEEK 14: F 05/13**  
+TOPIC
+* Finishing your project  
+* Sanding, painting, staining 
+
 LAB 
 * Final project progress review  
 * Project work  
